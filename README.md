@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0014-longest-common-prefix) |
 | [0973-k-closest-points-to-origin](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
@@ -44,4 +45,9 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Yuvraj-23/Data_Structure_And_Algorithms/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
